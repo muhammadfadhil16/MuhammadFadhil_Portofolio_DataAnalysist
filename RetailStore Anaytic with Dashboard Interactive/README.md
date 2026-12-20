@@ -1,6 +1,6 @@
 E-Commerce Sales & Profitability Dashboard
 
-![Dashboard Preview](RetailSales_Dashboard.png)
+![Dashboard Preview](Dashboard.png)
 *(Dashboard)*
 
 ## Ringkasan Proyek (Executive Summary)
